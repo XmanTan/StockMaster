@@ -3,7 +3,7 @@ import Predict
 import DataCollection
 from telegram.ext import Updater,CommandHandler,MessageHandler,Filters,ConversationHandler
 
-API = "5295828222:AAFERy5DfBtJN736B9Xz-YpyGhlqc7Wg8fg"
+API = ""
 
 PREDICTION = 0
 
